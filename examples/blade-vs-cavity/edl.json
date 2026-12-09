@@ -1,0 +1,5241 @@
+[
+ {
+  "id": 0,
+  "start": 0.0,
+  "end": 6.26,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_38829955.mp4",
+  "ss": 2.0,
+  "asset": "aerial_38829955",
+  "fade_in": 0.8,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 1.0,
+    "until": 5.8,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 1.0,
+    "until": 5.8,
+    "args": {
+     "kicker": "PGA Tour, 2026",
+     "main": "The first five events",
+     "sub": "all won with blades"
+    }
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "start": 6.26,
+  "end": 14.22,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573571.mp4",
+  "ss": 0.5,
+  "asset": "bag_6573571"
+ },
+ {
+  "id": 2,
+  "start": 14.22,
+  "end": 19.84,
+  "type": "diagram",
+  "name": "blade_vs_cavity",
+  "asset": "diag:blade_vs_cavity",
+  "n": 45
+ },
+ {
+  "id": 3,
+  "start": 19.84,
+  "end": 26.74,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/ge_01.jpg",
+  "asset": "ge_01",
+  "trans": "dissolve",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 6.55,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 6.55,
+    "args": {
+     "kicker": "Upstate New York",
+     "main": "1954"
+    }
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "start": 26.74,
+  "end": 30.46,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_38053420.mp4",
+  "ss": 1.0,
+  "asset": "sim_38053420"
+ },
+ {
+  "id": 5,
+  "start": 30.46,
+  "end": 32.74,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_5967509.mp4",
+  "ss": 0.3,
+  "asset": "workshop_5967509",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.3,
+    "until": 1.93,
+    "args": {
+     "kicker": "The engineer",
+     "parts": [
+      [
+       "Karsten ",
+       0
+      ],
+      [
+       "Solheim",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "start": 32.74,
+  "end": 37.46,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_3780161.mp4",
+  "ss": 6.0,
+  "asset": "range_3780161"
+ },
+ {
+  "id": 7,
+  "start": 37.46,
+  "end": 42.04,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/bergen_01.jpg",
+  "asset": "bergen_01",
+  "overlays": [
+   {
+    "kind": "loc",
+    "at": 0.5,
+    "until": 4.23,
+    "args": {
+     "name": "Bergen, Norway",
+     "sub": "Born 1911"
+    }
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "start": 42.04,
+  "end": 45.36,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_7827576.mp4",
+  "ss": 0.5,
+  "asset": "aerial_7827576",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 2.97,
+    "args": {
+     "amount": 0.35
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.3,
+    "until": 2.97,
+    "args": {
+     "kicker": "A new life",
+     "main": "Seattle, Washington"
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 9,
+  "start": 45.36,
+  "end": 49.54,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_37655310.mp4",
+  "ss": 3.0,
+  "asset": "workshop_37655310",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.3,
+    "until": 3.83,
+    "args": {
+     "kicker": "A shoemaker's son",
+     "main": "The family trade"
+    }
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "start": 49.54,
+  "end": 55.32,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/uw_01.jpg",
+  "asset": "uw_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.3,
+    "until": 5.43,
+    "args": {
+     "kicker": "One year of engineering",
+     "main": "University of Washington"
+    }
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "start": 55.32,
+  "end": 60.528,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_6997592.mp4",
+  "ss": 0.5,
+  "asset": "cast_6997592",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 4.858,
+    "args": {
+     "kicker": "During the war",
+     "main": "Building aircraft parts in San Diego"
+    }
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "start": 60.528,
+  "end": 62.94,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_6997690.mp4",
+  "ss": 0.5,
+  "asset": "cast_6997690",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.3,
+    "until": 2.062,
+    "args": {
+     "kicker": "Engineering career",
+     "main": "Convair, then General Electric"
+    }
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "start": 62.94,
+  "end": 68.84,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_5846664.mp4",
+  "ss": 2.0,
+  "asset": "workshop_5846664"
+ },
+ {
+  "id": 14,
+  "start": 68.84,
+  "end": 74.56,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_35687472.mp4",
+  "ss": 1.0,
+  "asset": "workshop_35687472"
+ },
+ {
+  "id": 15,
+  "start": 74.56,
+  "end": 78.68,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_6573629.mp4",
+  "ss": 0.2,
+  "asset": "putt_6573629"
+ },
+ {
+  "id": 16,
+  "start": 78.68,
+  "end": 84.44,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_5967519.mp4",
+  "ss": 0.3,
+  "asset": "workshop_5967519"
+ },
+ {
+  "id": 17,
+  "start": 84.44,
+  "end": 88.86,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_35170034.mp4",
+  "ss": 4.0,
+  "asset": "workshop_35170034"
+ },
+ {
+  "id": 18,
+  "start": 88.86,
+  "end": 94.84,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/redwood_03.jpg",
+  "asset": "redwood_03",
+  "overlays": [
+   {
+    "kind": "loc",
+    "at": 0.4,
+    "until": 5.63,
+    "args": {
+     "name": "Redwood City, California",
+     "sub": "The garage workshop, 1959"
+    }
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "start": 94.84,
+  "end": 100.06,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573579.mp4",
+  "ss": 0.3,
+  "asset": "ballslow_6573579",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 2.98,
+    "until": 4.87,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 2.98,
+    "until": 4.87,
+    "args": {
+     "kicker": "The company",
+     "main": "PING",
+     "main_size": 80
+    }
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "start": 100.06,
+  "end": 106.08,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_17482092.mp4",
+  "ss": 0.5,
+  "asset": "putt_17482092",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 5.67,
+    "args": {
+     "kicker": "Louise Solheim's name",
+     "parts": [
+      [
+       "The ",
+       0
+      ],
+      [
+       "Anser",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "start": 106.08,
+  "end": 109.3,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_37996470.mp4",
+  "ss": 2.0,
+  "asset": "putt_37996470"
+ },
+ {
+  "id": 22,
+  "start": 109.3,
+  "end": 116.88,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/tennis_10340714.mp4",
+  "ss": 1.0,
+  "asset": "tennis_10340714"
+ },
+ {
+  "id": 23,
+  "start": 116.88,
+  "end": 123.16,
+  "type": "diagram",
+  "name": "heel_toe",
+  "asset": "diag:heel_toe",
+  "n": 45
+ },
+ {
+  "id": 24,
+  "start": 123.16,
+  "end": 129.26,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573572.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573572"
+ },
+ {
+  "id": 25,
+  "start": 129.26,
+  "end": 135.26,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846389.mp4",
+  "ss": 2.0,
+  "asset": "forge_5846389",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 5.65,
+    "args": {
+     "kicker": "Traditional irons",
+     "main": "Forged carbon steel blades"
+    }
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "start": 135.26,
+  "end": 139.26,
+  "type": "diagram",
+  "name": "blade_mass",
+  "asset": "diag:blade_mass",
+  "n": 45
+ },
+ {
+  "id": 27,
+  "start": 139.26,
+  "end": 143.1,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/indoor_6573613.mp4",
+  "ss": 0.3,
+  "asset": "indoor_6573613"
+ },
+ {
+  "id": 28,
+  "start": 143.1,
+  "end": 150.58,
+  "type": "diagram",
+  "name": "strike_twist",
+  "asset": "diag:strike_twist",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 29,
+  "start": 150.58,
+  "end": 153.58,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/indoor_6573614.mp4",
+  "ss": 0.3,
+  "asset": "indoor_6573614"
+ },
+ {
+  "id": 30,
+  "start": 153.58,
+  "end": 158.88,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/phoenix_15822615.mp4",
+  "ss": 2.0,
+  "asset": "phoenix_15822615",
+  "overlays": [
+   {
+    "kind": "loc",
+    "at": 0.4,
+    "until": 4.95,
+    "args": {
+     "name": "Phoenix, Arizona",
+     "sub": "The family moves, 1961"
+    }
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "start": 158.88,
+  "end": 162.5,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846319.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846319",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.3,
+    "until": 3.27,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.3,
+    "until": 3.27,
+    "args": {
+     "kicker": "Unfinished forged heads",
+     "final": 100,
+     "suffix": " sets"
+    }
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "start": 162.5,
+  "end": 167.96,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846383.mp4",
+  "ss": 3.0,
+  "asset": "forge_5846383",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 5.11,
+    "args": {
+     "kicker": "According to MyGolfSpy",
+     "main": "Heads from Golfcraft"
+    }
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "start": 167.96,
+  "end": 172.48,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_35687470.mp4",
+  "ss": 0.5,
+  "asset": "workshop_35687470"
+ },
+ {
+  "id": 34,
+  "start": 172.48,
+  "end": 180.1,
+  "type": "diagram",
+  "name": "ping69",
+  "asset": "diag:ping69",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 35,
+  "start": 180.1,
+  "end": 187.62,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_38025676.mp4",
+  "ss": 0.5,
+  "asset": "green_38025676",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 7.17,
+    "args": {
+     "kicker": "1961",
+     "parts": [
+      [
+       "The ",
+       0
+      ],
+      [
+       "Ping 69",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "start": 187.62,
+  "end": 191.02,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6573581.mp4",
+  "ss": 1.0,
+  "asset": "sim_6573581"
+ },
+ {
+  "id": 37,
+  "start": 191.02,
+  "end": 196.74,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846379.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846379",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 5.37,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 5.37,
+    "args": {
+     "kicker": "The detail nobody mentions",
+     "main": "The first cavity back\nwas forged"
+    }
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "start": 196.74,
+  "end": 200.44,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_38103752.mp4",
+  "ss": 1.0,
+  "asset": "forge_38103752"
+ },
+ {
+  "id": 39,
+  "start": 200.44,
+  "end": 205.46,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846586.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846586"
+ },
+ {
+  "id": 40,
+  "start": 205.46,
+  "end": 210.52,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_36392509.mp4",
+  "ss": 2.0,
+  "asset": "workshop_36392509",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 4.71,
+    "args": {
+     "kicker": "1967",
+     "main": "Karsten goes full-time"
+    }
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "start": 210.52,
+  "end": 216.26,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/apollo_01.jpg",
+  "asset": "apollo_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 5.39,
+    "args": {
+     "kicker": "July 1969",
+     "main": "A month after Apollo 11"
+    }
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "start": 216.26,
+  "end": 220.18,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_33938968.mp4",
+  "ss": 1.0,
+  "asset": "cast_33938968"
+ },
+ {
+  "id": 43,
+  "start": 220.18,
+  "end": 227.04,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_5121750.mp4",
+  "ss": 0.5,
+  "asset": "cast_5121750",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 6.51,
+    "args": {
+     "kicker": "Investment cast",
+     "parts": [
+      [
+       "17-4 ",
+       1
+      ],
+      [
+       "stainless steel",
+       0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "start": 227.04,
+  "end": 230.94,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_33939016.mp4",
+  "ss": 2.0,
+  "asset": "cast_33939016",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 3.55,
+    "args": {
+     "kicker": "Out of the mold",
+     "parts": [
+      [
+       "Every head ",
+       0
+      ],
+      [
+       "identical",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "start": 230.94,
+  "end": 238.347,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_9208366.mp4",
+  "ss": 1.0,
+  "asset": "sim_9208366"
+ },
+ {
+  "id": 46,
+  "start": 238.347,
+  "end": 246.227,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573574.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573574",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 5.12,
+    "until": 7.53,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 5.12,
+    "until": 7.53,
+    "args": {
+     "kicker": "A club professional",
+     "main": "\u201cKeep those ugly irons\nout of my shop.\u201d",
+     "main_size": 52
+    }
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "start": 246.227,
+  "end": 251.127,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_6573644.mp4",
+  "ss": 1.0,
+  "asset": "putt_6573644"
+ },
+ {
+  "id": 48,
+  "start": 251.127,
+  "end": 253.967,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/minnesota_01.jpg",
+  "asset": "minnesota_01",
+  "overlays": [
+   {
+    "kind": "loc",
+    "at": 0.4,
+    "until": 2.49,
+    "args": {
+     "name": "Minnesota",
+     "sub": "Club pro Bud Timbrook"
+    }
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "start": 253.967,
+  "end": 261.227,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573570.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573570",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 6.91,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.4,
+    "until": 6.91,
+    "args": {
+     "kicker": "Bud Timbrook's order",
+     "final": 30,
+     "suffix": " sets"
+    }
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "start": 261.227,
+  "end": 265.587,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_38053417.mp4",
+  "ss": 0.5,
+  "asset": "walk_38053417",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 2.5,
+    "until": 4.01,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 2.5,
+    "until": 4.01,
+    "args": {
+     "kicker": "Bud Timbrook",
+     "main": "\u201cMy members' handicaps\nare going down.\u201d",
+     "main_size": 52
+    }
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "start": 265.587,
+  "end": 272.187,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6542255.mp4",
+  "ss": 1.0,
+  "asset": "range_6542255"
+ },
+ {
+  "id": 52,
+  "start": 272.187,
+  "end": 275.907,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_30781373.mp4",
+  "ss": 3.0,
+  "asset": "aerial_30781373"
+ },
+ {
+  "id": 53,
+  "start": 275.907,
+  "end": 282.627,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6573580.mp4",
+  "ss": 0.5,
+  "asset": "sim_6573580"
+ },
+ {
+  "id": 54,
+  "start": 282.627,
+  "end": 287.267,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573573.mp4",
+  "ss": 0.5,
+  "asset": "bag_6573573",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 4.29,
+    "args": {
+     "kicker": "The hosel",
+     "parts": [
+      [
+       "Where the shaft ",
+       0
+      ],
+      [
+       "meets the head",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "start": 287.267,
+  "end": 293.327,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573502.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573502"
+ },
+ {
+  "id": 56,
+  "start": 293.327,
+  "end": 300.227,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/dollar_01.jpg",
+  "asset": "dollar_01",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 1.0,
+    "until": 6.55,
+    "args": {
+     "kicker": "The groove fight",
+     "parts": [
+      [
+       "No thicker than ",
+       0
+      ],
+      [
+       "a dollar bill",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "start": 300.227,
+  "end": 303.007,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_29188239.mp4",
+  "ss": 2.0,
+  "asset": "court_29188239"
+ },
+ {
+  "id": 58,
+  "start": 303.007,
+  "end": 306.227,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_32742697.mp4",
+  "ss": 1.0,
+  "asset": "aerial_32742697"
+ },
+ {
+  "id": 59,
+  "start": 306.227,
+  "end": 310.987,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6573584.mp4",
+  "ss": 0.5,
+  "asset": "sim_6573584"
+ },
+ {
+  "id": 60,
+  "start": 310.987,
+  "end": 315.187,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/masters_01.jpg",
+  "asset": "masters_01"
+ },
+ {
+  "id": 61,
+  "start": 315.187,
+  "end": 319.887,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/masters_02.jpg",
+  "asset": "masters_02",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 4.35,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 4.35,
+    "args": {
+     "kicker": "The Masters",
+     "main": "April 1997"
+    }
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "start": 319.887,
+  "end": 323.927,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_09.jpg",
+  "asset": "tiger_09",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 3.69,
+    "args": {
+     "kicker": "Won by 12 shots",
+     "main": "Tiger Woods"
+    }
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "start": 323.927,
+  "end": 331.607,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_9362181.mp4",
+  "ss": 1.0,
+  "asset": "sim_9362181",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 1.2,
+    "until": 7.33,
+    "args": {
+     "kicker": "Tiger's 1997 bag",
+     "parts": [
+      [
+       "Two different ",
+       0
+      ],
+      [
+       "Mizuno blades",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "start": 331.607,
+  "end": 339.307,
+  "type": "diagram",
+  "name": "split_set",
+  "asset": "diag:split_set",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 65,
+  "start": 339.307,
+  "end": 346.207,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_12.jpg",
+  "asset": "tiger_12",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 6.55,
+    "args": {
+     "kicker": "Mizuno tour rep Jeff Cook",
+     "parts": [
+      [
+       "\u201cThe least amount of ",
+       0
+      ],
+      [
+       "offset\u201d",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "start": 346.207,
+  "end": 352.167,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573568.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6573568",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.8,
+    "until": 5.61,
+    "args": {
+     "kicker": "Offset",
+     "parts": [
+      [
+       "Face sits ",
+       0
+      ],
+      [
+       "behind the shaft",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "start": 352.167,
+  "end": 358.927,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_06.jpg",
+  "asset": "tiger_06",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 6.41,
+    "args": {
+     "kicker": "1998",
+     "parts": [
+      [
+       "Titleist sends ",
+       0
+      ],
+      [
+       "Larry Bobka",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "start": 358.927,
+  "end": 366.127,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_27946187.mp4",
+  "ss": 0.5,
+  "asset": "range_27946187",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.85,
+    "args": {
+     "kicker": "Isleworth, per Golf Magazine",
+     "main": "90 minutes of watching"
+    }
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "start": 366.127,
+  "end": 370.627,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_6573486.mp4",
+  "ss": 1.0,
+  "asset": "walk_6573486"
+ },
+ {
+  "id": 70,
+  "start": 370.627,
+  "end": 375.427,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/indoor_9240968.mp4",
+  "ss": 1.0,
+  "asset": "indoor_9240968"
+ },
+ {
+  "id": 71,
+  "start": 375.427,
+  "end": 380.387,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_05.jpg",
+  "asset": "tiger_05"
+ },
+ {
+  "id": 72,
+  "start": 380.387,
+  "end": 385.487,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/hogan_02.jpg",
+  "asset": "hogan_02",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 4.75,
+    "args": {
+     "kicker": "Ben Hogan Apex",
+     "main": "The sole Tiger asked for"
+    }
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "start": 385.487,
+  "end": 391.927,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_11.jpg",
+  "asset": "tiger_11",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.6,
+    "until": 6.09,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.6,
+    "until": 6.09,
+    "args": {
+     "kicker": "2000 \u2013 2001",
+     "main": "Four majors in a row"
+    }
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "start": 391.927,
+  "end": 398.467,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_14.jpg",
+  "asset": "tiger_14",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.19,
+    "args": {
+     "kicker": "Forged blades",
+     "main": "Titleist \u2192 Nike \u2192 TaylorMade"
+    }
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "start": 398.467,
+  "end": 404.527,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/masters_04.jpg",
+  "asset": "masters_04",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 5.71,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.4,
+    "until": 5.71,
+    "args": {
+     "kicker": "Masters 2019",
+     "final": 15,
+     "sub": "major championships"
+    }
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "start": 404.527,
+  "end": 411.487,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_01.jpg",
+  "asset": "tiger_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.61,
+    "args": {
+     "kicker": "Tiger Woods, to Golf Magazine",
+     "main": "\u201cVery simple\u201d about his blades"
+    }
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "start": 411.487,
+  "end": 417.087,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6541467.mp4",
+  "ss": 0.5,
+  "asset": "range_6541467"
+ },
+ {
+  "id": 78,
+  "start": 417.087,
+  "end": 423.367,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541461.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6541461"
+ },
+ {
+  "id": 79,
+  "start": 423.367,
+  "end": 428.947,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_28224067.mp4",
+  "ss": 0.5,
+  "asset": "sim_28224067"
+ },
+ {
+  "id": 80,
+  "start": 428.947,
+  "end": 431.447,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6573583.mp4",
+  "ss": 0.5,
+  "asset": "sim_6573583",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.3,
+    "until": 2.15,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.3,
+    "until": 2.15,
+    "args": {
+     "kicker": "The old belief",
+     "main": "A real player plays blades"
+    }
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "start": 431.447,
+  "end": 437.907,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573427.mp4",
+  "ss": 1.0,
+  "asset": "range_6573427"
+ },
+ {
+  "id": 82,
+  "start": 437.907,
+  "end": 442.707,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6256763.mp4",
+  "ss": 2.0,
+  "asset": "bunker_6256763",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 4.45,
+    "args": {
+     "kicker": "The belief",
+     "parts": [
+      [
+       "The blade is ",
+       0
+      ],
+      [
+       "a diploma",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "start": 442.707,
+  "end": 449.867,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_32742701.mp4",
+  "ss": 1.0,
+  "asset": "aerial_32742701"
+ },
+ {
+  "id": 84,
+  "start": 449.867,
+  "end": 451.987,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_38025719.mp4",
+  "ss": 0.5,
+  "asset": "green_38025719",
+  "blur": true,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 1.77,
+    "args": {
+     "amount": 0.3
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 1.77,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 0
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.4,
+    "until": 1.77,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "start": 451.987,
+  "end": 458.827,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/hogan_01.jpg",
+  "asset": "hogan_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.49,
+    "args": {
+     "kicker": "From Hogan to Woods",
+     "main": "The best ball strikers"
+    }
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "start": 458.827,
+  "end": 465.827,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/mickelson_02.jpg",
+  "asset": "mickelson_02",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.65,
+    "args": {
+     "kicker": "Tour players",
+     "main": "Reaching for the same tool"
+    }
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "start": 465.827,
+  "end": 468.187,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_38053408.mp4",
+  "ss": 0.5,
+  "asset": "green_38053408",
+  "blur": true,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 2.01,
+    "args": {
+     "amount": 0.3
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.01,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 0
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.01,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 1
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.4,
+    "until": 2.01,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "start": 468.187,
+  "end": 472.647,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541466.mp4",
+  "ss": 0.5,
+  "asset": "ballslow_6541466"
+ },
+ {
+  "id": 89,
+  "start": 472.647,
+  "end": 475.417,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_9362316.mp4",
+  "ss": 0.5,
+  "asset": "ballslow_9362316"
+ },
+ {
+  "id": 90,
+  "start": 475.417,
+  "end": 481.917,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573616.mp4",
+  "ss": 1.0,
+  "asset": "range_6573616"
+ },
+ {
+  "id": 91,
+  "start": 481.917,
+  "end": 488.237,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541680.mp4",
+  "ss": 0.5,
+  "asset": "ballslow_6541680"
+ },
+ {
+  "id": 92,
+  "start": 488.237,
+  "end": 490.897,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_6256818.mp4",
+  "ss": 0.5,
+  "asset": "sunset_6256818",
+  "blur": true,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 2.31,
+    "args": {
+     "amount": 0.3
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.31,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 0
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.31,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 1
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.31,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 2
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.4,
+    "until": 2.31,
+    "args": {
+     "kicker": "Why blades made sense",
+     "items": [
+      "The people",
+      "The feedback",
+      "The control"
+     ],
+     "idx": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "start": 490.897,
+  "end": 498.117,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_5428587.mp4",
+  "ss": 1.0,
+  "asset": "bunker_5428587"
+ },
+ {
+  "id": 94,
+  "start": 498.117,
+  "end": 504.737,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541857.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6541857",
+  "overlays": [
+   {
+    "kind": "track",
+    "at": 0.6,
+    "until": 6.27,
+    "args": {
+     "points": [
+      [
+       1700,
+       1650
+      ],
+      [
+       1900,
+       1100
+      ],
+      [
+       2150,
+       760
+      ],
+      [
+       2450,
+       560
+      ],
+      [
+       2780,
+       520
+      ],
+      [
+       3050,
+       620
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "start": 504.737,
+  "end": 509.837,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_37996469.mp4",
+  "ss": 2.0,
+  "asset": "sim_37996469"
+ },
+ {
+  "id": 96,
+  "start": 509.837,
+  "end": 519.497,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_38025726.mp4",
+  "ss": 0.5,
+  "asset": "bag_38025726"
+ },
+ {
+  "id": 97,
+  "start": 519.497,
+  "end": 526.297,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_8065879.mp4",
+  "ss": 3.0,
+  "asset": "bunker_8065879"
+ },
+ {
+  "id": 98,
+  "start": 526.297,
+  "end": 533.197,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/scheffler_01.jpg",
+  "asset": "scheffler_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.55,
+    "args": {
+     "kicker": "The tool of the best",
+     "main": "Forged blades"
+    }
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "start": 533.197,
+  "end": 542.157,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_30781370.mp4",
+  "ss": 1.0,
+  "asset": "aerial_30781370"
+ },
+ {
+  "id": 100,
+  "start": 542.157,
+  "end": 548.907,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/irons_01.jpg",
+  "asset": "irons_01",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 6.4,
+    "args": {
+     "kicker": "1978",
+     "parts": [
+      [
+       "The original ",
+       0
+      ],
+      [
+       "Ping Eye",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "start": 548.907,
+  "end": 553.057,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_9362307.mp4",
+  "ss": 1.0,
+  "asset": "sim_9362307"
+ },
+ {
+  "id": 102,
+  "start": 553.057,
+  "end": 560.397,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_31533963.mp4",
+  "ss": 0.5,
+  "asset": "bag_31533963",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 6.99,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 6.99,
+    "args": {
+     "kicker": "Fall 1982",
+     "main": "The Ping Eye 2"
+    }
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "start": 560.397,
+  "end": 566.877,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_9362313.mp4",
+  "ss": 1.0,
+  "asset": "sim_9362313"
+ },
+ {
+  "id": 104,
+  "start": 566.877,
+  "end": 575.917,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_5121753.mp4",
+  "ss": 1.0,
+  "asset": "cast_5121753",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 8.69,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.5,
+    "until": 8.69,
+    "args": {
+     "kicker": "Clubs per day, per MyGolfSpy",
+     "final": 5000,
+     "comma": true
+    }
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "start": 575.917,
+  "end": 578.237,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_6573635.mp4",
+  "ss": 0.5,
+  "asset": "green_6573635"
+ },
+ {
+  "id": 106,
+  "start": 578.237,
+  "end": 585.087,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_36243907.mp4",
+  "ss": 0.5,
+  "asset": "bag_36243907"
+ },
+ {
+  "id": 107,
+  "start": 585.087,
+  "end": 594.437,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_6573402.mp4",
+  "ss": 0.5,
+  "asset": "aerial_6573402",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 9.0,
+    "args": {
+     "kicker": "Hogan's market share",
+     "main": "Nearly 15% \u2192 5.4%"
+    }
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "start": 594.437,
+  "end": 598.377,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573535.mp4",
+  "ss": 0.5,
+  "asset": "range_6573535"
+ },
+ {
+  "id": 109,
+  "start": 598.377,
+  "end": 609.577,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6541459.mp4",
+  "ss": 0.5,
+  "asset": "bag_6541459",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 10.85,
+    "args": {
+     "kicker": "The Hogan Edge, 1988",
+     "parts": [
+      [
+       "Perimeter weighted, ",
+       0
+      ],
+      [
+       "low CG",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "start": 609.577,
+  "end": 613.577,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_32742700.mp4",
+  "ss": 1.0,
+  "asset": "aerial_32742700"
+ },
+ {
+  "id": 111,
+  "start": 613.577,
+  "end": 618.097,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_37996468.mp4",
+  "ss": 1.0,
+  "asset": "putt_37996468"
+ },
+ {
+  "id": 112,
+  "start": 618.097,
+  "end": 619.617,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/indoor_33511561.mp4",
+  "ss": 1.0,
+  "asset": "indoor_33511561"
+ },
+ {
+  "id": 113,
+  "start": 619.617,
+  "end": 635.077,
+  "type": "diagram",
+  "name": "grooves",
+  "asset": "diag:grooves",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 114,
+  "start": 635.077,
+  "end": 640.657,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_5121743.mp4",
+  "ss": 1.0,
+  "asset": "cast_5121743"
+ },
+ {
+  "id": 115,
+  "start": 640.657,
+  "end": 648.637,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573554.mp4",
+  "ss": 1.0,
+  "asset": "range_6573554",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 7.63,
+    "args": {
+     "kicker": "Beryllium copper Eye 2",
+     "main": "Tearing up balata covers"
+    }
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "start": 648.637,
+  "end": 650.917,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_38025721.mp4",
+  "ss": 0.5,
+  "asset": "putt_38025721"
+ },
+ {
+  "id": 117,
+  "start": 650.917,
+  "end": 653.397,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_5759818.mp4",
+  "ss": 1.0,
+  "asset": "workshop_5759818"
+ },
+ {
+  "id": 118,
+  "start": 653.397,
+  "end": 657.377,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_5972110.mp4",
+  "ss": 1.0,
+  "asset": "workshop_5972110"
+ },
+ {
+  "id": 119,
+  "start": 657.377,
+  "end": 660.417,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_39071580.mp4",
+  "ss": 3.0,
+  "asset": "court_39071580",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.3,
+    "until": 2.69,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.3,
+    "until": 2.69,
+    "args": {
+     "kicker": "One tiny radius",
+     "main": "A seven-year war"
+    }
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "start": 660.417,
+  "end": 675.397,
+  "type": "diagram",
+  "name": "groove_spacing",
+  "asset": "diag:groove_spacing",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 121,
+  "start": 675.397,
+  "end": 682.937,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_20663018.mp4",
+  "ss": 2.0,
+  "asset": "workshop_20663018",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.8,
+    "until": 7.19,
+    "args": {
+     "kicker": "A Ping insider, to MyGolfSpy",
+     "parts": [
+      [
+       "The thickness of ",
+       0
+      ],
+      [
+       "a dollar bill",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "start": 682.937,
+  "end": 686.597,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_28122932.mp4",
+  "ss": 0.5,
+  "asset": "court_28122932",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 3.31,
+    "args": {
+     "kicker": "The ruling",
+     "main": "Eye 2: non-conforming"
+    }
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "start": 686.597,
+  "end": 694.797,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573547.mp4",
+  "ss": 0.5,
+  "asset": "range_6573547",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.8,
+    "until": 7.85,
+    "args": {
+     "kicker": "The USGA's own testing",
+     "parts": [
+      [
+       "No real ",
+       0
+      ],
+      [
+       "advantage",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "start": 694.797,
+  "end": 705.837,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6256766.mp4",
+  "ss": 1.0,
+  "asset": "bunker_6256766",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.6,
+    "until": 10.69,
+    "args": {
+     "kicker": "PGA Tour testing",
+     "main": "Better from wet rough"
+    }
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "start": 705.837,
+  "end": 710.997,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/pgatour_01.jpg",
+  "asset": "pgatour_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 4.81,
+    "args": {
+     "kicker": "PGA Tour",
+     "main": "Ban from the 1990 season"
+    }
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "start": 710.997,
+  "end": 718.705,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_5597180.mp4",
+  "ss": 0.5,
+  "asset": "court_5597180"
+ },
+ {
+  "id": 127,
+  "start": 718.705,
+  "end": 721.497,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_6079434.mp4",
+  "ss": 3.0,
+  "asset": "court_6079434",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 2.443,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.4,
+    "until": 2.443,
+    "args": {
+     "kicker": "Asked from the USGA and the Tour, each",
+     "final": 100,
+     "prefix": "$",
+     "suffix": "M"
+    }
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "start": 721.497,
+  "end": 724.777,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_37996383.mp4",
+  "ss": 1.0,
+  "asset": "aerial_37996383"
+ },
+ {
+  "id": 129,
+  "start": 724.777,
+  "end": 733.337,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_4809347.mp4",
+  "ss": 0.5,
+  "asset": "court_4809347",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 8.21,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 8.21,
+    "args": {
+     "kicker": "Per Kermit Zarley",
+     "main": "December 1, 1989"
+    }
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "start": 733.337,
+  "end": 738.857,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_10822853.mp4",
+  "ss": 5.0,
+  "asset": "green_10822853",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 5.17,
+    "args": {
+     "kicker": "Karsten's company and",
+     "main": "9 PGA Tour pros sue"
+    }
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "start": 738.857,
+  "end": 745.757,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/pgatour_03.jpg",
+  "asset": "pgatour_03",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 6.55,
+    "args": {
+     "kicker": "Commissioner Deane Beman",
+     "parts": [
+      [
+       "\u201cProtecting ",
+       0
+      ],
+      [
+       "the game\u201d",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "start": 745.757,
+  "end": 751.317,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_6256816.mp4",
+  "ss": 0.5,
+  "asset": "sunset_6256816"
+ },
+ {
+  "id": 133,
+  "start": 751.317,
+  "end": 755.237,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573618.mp4",
+  "ss": 0.5,
+  "asset": "range_6573618"
+ },
+ {
+  "id": 134,
+  "start": 755.237,
+  "end": 762.177,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573539.mp4",
+  "ss": 0.5,
+  "asset": "range_6573539"
+ },
+ {
+  "id": 135,
+  "start": 762.177,
+  "end": 774.657,
+  "type": "diagram",
+  "name": "legal_timeline",
+  "asset": "diag:legal_timeline",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 136,
+  "start": 774.657,
+  "end": 781.167,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/standrews_01.jpg",
+  "asset": "standrews_01",
+  "overlays": [
+   {
+    "kind": "loc",
+    "at": 0.5,
+    "until": 6.16,
+    "args": {
+     "name": "St Andrews, Scotland",
+     "sub": "The R&A never signed on"
+    }
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "start": 781.167,
+  "end": 785.377,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_37995800.mp4",
+  "ss": 1.0,
+  "asset": "sim_37995800"
+ },
+ {
+  "id": 138,
+  "start": 785.377,
+  "end": 794.257,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_19384326.mp4",
+  "ss": 0.5,
+  "asset": "court_19384326"
+ },
+ {
+  "id": 139,
+  "start": 794.257,
+  "end": 803.537,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/court_20001948.mp4",
+  "ss": 20.0,
+  "asset": "court_20001948"
+ },
+ {
+  "id": 140,
+  "start": 803.537,
+  "end": 811.557,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_3140211.mp4",
+  "ss": 5.0,
+  "asset": "aerial_3140211",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 1.0,
+    "until": 7.67,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 1.0,
+    "until": 7.67,
+    "args": {
+     "kicker": "April 1993",
+     "main": "The Tour paid Ping's legal fees",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "start": 811.557,
+  "end": 813.057,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_8065880.mp4",
+  "ss": 1.0,
+  "asset": "bag_8065880"
+ },
+ {
+  "id": 142,
+  "start": 813.057,
+  "end": 824.197,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_9362304.mp4",
+  "ss": 1.0,
+  "asset": "sim_9362304"
+ },
+ {
+  "id": 143,
+  "start": 824.197,
+  "end": 830.157,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_37996257.mp4",
+  "ss": 2.0,
+  "asset": "sunset_37996257",
+  "trans": "dissolve",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 5.61,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.5,
+    "until": 5.61,
+    "args": {
+     "kicker": "Karsten Solheim",
+     "main": "1911 \u2013 2000"
+    }
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "start": 830.157,
+  "end": 833.357,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_18138331.mp4",
+  "ss": 1.0,
+  "asset": "aerial_18138331",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 2.85,
+    "args": {
+     "amount": 0.35
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.3,
+    "until": 2.85,
+    "args": {
+     "kicker": "Inducted 2001",
+     "main": "World Golf Hall of Fame"
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 145,
+  "start": 833.357,
+  "end": 836.437,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_6573521.mp4",
+  "ss": 0.2,
+  "asset": "putt_6573521"
+ },
+ {
+  "id": 146,
+  "start": 836.437,
+  "end": 845.617,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_38053404.mp4",
+  "ss": 0.5,
+  "asset": "putt_38053404",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 8.83,
+    "args": {
+     "kicker": "2010 groove rule",
+     "main": "Pre-1990 Eye 2 still legal"
+    }
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "start": 845.617,
+  "end": 847.797,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/mickelson_01.jpg",
+  "asset": "mickelson_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 1.83,
+    "args": {
+     "kicker": "Puts an Eye 2 wedge in play",
+     "main": "Phil Mickelson"
+    }
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "start": 847.797,
+  "end": 854.637,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_9362183.mp4",
+  "ss": 0.5,
+  "asset": "bag_9362183",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 6.49,
+    "args": {
+     "amount": 0.25
+    }
+   },
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 6.49,
+    "args": {
+     "kicker": "Scott McCarron",
+     "parts": [
+      [
+       "\u201cIt's cheating\u201d",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 149,
+  "start": 854.637,
+  "end": 862.237,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573575.mp4",
+  "ss": 0.5,
+  "asset": "bag_6573575",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 7.25,
+    "args": {
+     "amount": 0.25
+    }
+   },
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 7.25,
+    "args": {
+     "kicker": "Tom Watson",
+     "parts": [
+      [
+       "8-time major winner",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 150,
+  "start": 862.237,
+  "end": 868.477,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/mickelson_03.jpg",
+  "asset": "mickelson_03",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 5.89,
+    "args": {
+     "kicker": "Mickelson's answer",
+     "main": "\u201cApproved for play\u201d"
+    }
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "start": 868.477,
+  "end": 874.537,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_37996477.mp4",
+  "ss": 0.3,
+  "asset": "putt_37996477",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 5.71,
+    "args": {
+     "kicker": "From March 29, 2010",
+     "parts": [
+      [
+       "Ping waives the right ",
+       0
+      ],
+      [
+       "on Tour",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "start": 874.537,
+  "end": 881.617,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_38053418.mp4",
+  "ss": 1.0,
+  "asset": "putt_38053418"
+ },
+ {
+  "id": 153,
+  "start": 881.617,
+  "end": 887.757,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846381.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846381",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.3,
+    "until": 5.79,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.3,
+    "until": 5.79,
+    "args": {
+     "kicker": "",
+     "main": "But the blade refused to die",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "start": 887.757,
+  "end": 892.687,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846387.mp4",
+  "ss": 2.0,
+  "asset": "forge_5846387"
+ },
+ {
+  "id": 155,
+  "start": 892.687,
+  "end": 894.777,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_37996255.mp4",
+  "ss": 2.0,
+  "asset": "bunker_37996255"
+ },
+ {
+  "id": 156,
+  "start": 894.777,
+  "end": 905.977,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_38025680.mp4",
+  "ss": 0.5,
+  "asset": "green_38025680",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 3.0,
+    "until": 10.85,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 3.0,
+    "until": 10.85,
+    "args": {
+     "kicker": "Blade wins, 2026 regular season",
+     "final": 17,
+     "suffix": " of 37"
+    }
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "start": 905.977,
+  "end": 909.697,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_36243909.mp4",
+  "ss": 1.0,
+  "asset": "green_36243909",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 3.37,
+    "args": {
+     "kicker": "Per Golf Magazine",
+     "parts": [
+      [
+       "First five events: ",
+       0
+      ],
+      [
+       "all blades",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "start": 909.697,
+  "end": 911.897,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/rory_03.jpg",
+  "asset": "rory_03",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 1.85,
+    "args": {
+     "kicker": "The exception",
+     "main": "Rory McIlroy"
+    }
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "start": 911.897,
+  "end": 919.037,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6541456.mp4",
+  "ss": 1.0,
+  "asset": "bag_6541456",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.8,
+    "until": 6.79,
+    "args": {
+     "kicker": "Start of 2026",
+     "parts": [
+      [
+       "TaylorMade ",
+       0
+      ],
+      [
+       "P7CB cavity backs",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "start": 919.037,
+  "end": 923.337,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/rory_01.jpg",
+  "asset": "rory_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 3.95,
+    "args": {
+     "kicker": "Rory McIlroy",
+     "main": "\u201cIf there's help to be had\u2026\u201d"
+    }
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "start": 923.337,
+  "end": 933.977,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541683.mp4",
+  "ss": 2.0,
+  "asset": "ballslow_6541683",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 2.5,
+    "until": 10.29,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 2.5,
+    "until": 10.29,
+    "args": {
+     "kicker": "His mishit 5-irons, coming up short",
+     "final": 15,
+     "prefix": "10\u2013",
+     "suffix": " yds"
+    }
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "start": 933.977,
+  "end": 938.757,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_27403544.mp4",
+  "ss": 1.0,
+  "asset": "aerial_27403544",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 4.43,
+    "args": {
+     "kicker": "Rory McIlroy at Pebble Beach",
+     "parts": [
+      [
+       "\u201cThat experiment's ",
+       0
+      ],
+      [
+       "over\u201d",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "start": 938.757,
+  "end": 943.297,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/rory_02.jpg",
+  "asset": "rory_02",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 4.19,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 4.19,
+    "args": {
+     "kicker": "Back in blades",
+     "main": "Back-to-back Masters"
+    }
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "start": 943.297,
+  "end": 949.226,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/scheffler_02.jpg",
+  "asset": "scheffler_02",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 5.579,
+    "args": {
+     "kicker": "3 wins \u2022 TaylorMade P7TW blades",
+     "main": "Scottie Scheffler"
+    }
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "start": 949.226,
+  "end": 955.766,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573582.mp4",
+  "ss": 0.5,
+  "asset": "bag_6573582",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 6.19,
+    "args": {
+     "amount": 0.25
+    }
+   },
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 6.19,
+    "args": {
+     "kicker": "Chris Gotterup",
+     "parts": [
+      [
+       "3 wins \u2022 Bridgestone muscle backs",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 166,
+  "start": 955.766,
+  "end": 960.386,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573585.mp4",
+  "ss": 0.5,
+  "asset": "bag_6573585",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 4.27,
+    "args": {
+     "amount": 0.25
+    }
+   },
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 4.27,
+    "args": {
+     "kicker": "Justin Rose",
+     "parts": [
+      [
+       "Miura muscle backs",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 167,
+  "start": 960.386,
+  "end": 963.746,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6101752.mp4",
+  "ss": 1.0,
+  "asset": "bunker_6101752"
+ },
+ {
+  "id": 168,
+  "start": 963.746,
+  "end": 976.646,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6541674.mp4",
+  "ss": 0.5,
+  "asset": "sim_6541674",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 12.55,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.5,
+    "until": 12.55,
+    "args": {
+     "kicker": "Ping iron wins this season",
+     "final": 6,
+     "sub": "none of them with a blade"
+    }
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "start": 976.646,
+  "end": 982.086,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573612.mp4",
+  "ss": 1.0,
+  "asset": "range_6573612"
+ },
+ {
+  "id": 170,
+  "start": 982.086,
+  "end": 986.006,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_31746926.mp4",
+  "ss": 1.0,
+  "asset": "aerial_31746926"
+ },
+ {
+  "id": 171,
+  "start": 986.006,
+  "end": 993.346,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_5121754.mp4",
+  "ss": 2.0,
+  "asset": "cast_5121754",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 6.99,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.5,
+    "until": 6.99,
+    "args": {
+     "kicker": "Part two",
+     "main": "Follow the incentives"
+    }
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "start": 993.346,
+  "end": 1016.106,
+  "type": "diagram",
+  "name": "loft_7iron",
+  "asset": "diag:loft_7iron",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 173,
+  "start": 1016.106,
+  "end": 1022.126,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6256586.mp4",
+  "ss": 1.0,
+  "asset": "sim_6256586",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 5.67,
+    "args": {
+     "kicker": "Loft creep",
+     "parts": [
+      [
+       "Today's 7-iron, ",
+       0
+      ],
+      [
+       "yesterday's 5-iron",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "start": 1022.126,
+  "end": 1025.966,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6541858.mp4",
+  "ss": 1.0,
+  "asset": "range_6541858"
+ },
+ {
+  "id": 175,
+  "start": 1025.966,
+  "end": 1032.946,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573542.mp4",
+  "ss": 0.5,
+  "asset": "range_6573542"
+ },
+ {
+  "id": 176,
+  "start": 1032.946,
+  "end": 1035.166,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573537.mp4",
+  "ss": 0.5,
+  "asset": "range_6573537"
+ },
+ {
+  "id": 177,
+  "start": 1035.166,
+  "end": 1041.286,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573556.mp4",
+  "ss": 0.5,
+  "asset": "range_6573556",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 3.54,
+    "until": 5.77,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 3.54,
+    "until": 5.77,
+    "args": {
+     "kicker": "The number you remember",
+     "main": "CARRY",
+     "main_size": 90
+    }
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "start": 1041.286,
+  "end": 1050.446,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6541455.mp4",
+  "ss": 0.5,
+  "asset": "range_6541455",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.8,
+    "until": 8.81,
+    "args": {
+     "kicker": "Golf Digest",
+     "parts": [
+      [
+       "The 7-iron is ",
+       0
+      ],
+      [
+       "the fitting club",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "start": 1050.446,
+  "end": 1060.666,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_9240969.mp4",
+  "ss": 1.0,
+  "asset": "bag_9240969"
+ },
+ {
+  "id": 180,
+  "start": 1060.666,
+  "end": 1064.006,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_6541464.mp4",
+  "ss": 0.5,
+  "asset": "walk_6541464"
+ },
+ {
+  "id": 181,
+  "start": 1064.006,
+  "end": 1078.206,
+  "type": "diagram",
+  "name": "launch",
+  "asset": "diag:launch",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 182,
+  "start": 1078.206,
+  "end": 1090.686,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541465.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6541465",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 12.13,
+    "args": {
+     "kicker": "Golf Magazine warns",
+     "main": "Strong lofts can hurt slower swings"
+    }
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "start": 1090.686,
+  "end": 1100.006,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573619.mp4",
+  "ss": 0.5,
+  "asset": "range_6573619",
+  "blur": true,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 8.97,
+    "args": {
+     "amount": 0.3
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 8.97,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 0
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.3,
+    "until": 8.97,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "start": 1100.006,
+  "end": 1103.986,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573543.mp4",
+  "ss": 0.5,
+  "asset": "ballslow_6573543",
+  "blur": true,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 3.63,
+    "args": {
+     "amount": 0.3
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 3.63,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 0
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 3.63,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 1
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.3,
+    "until": 3.63,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "start": 1103.986,
+  "end": 1109.066,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_6541458.mp4",
+  "ss": 1.0,
+  "asset": "sim_6541458"
+ },
+ {
+  "id": 186,
+  "start": 1109.066,
+  "end": 1111.786,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573546.mp4",
+  "ss": 0.5,
+  "asset": "ballslow_6573546",
+  "blur": true,
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 2.37,
+    "args": {
+     "amount": 0.3
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.37,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 0
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.37,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 1
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.0,
+    "until": 2.37,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 2
+    }
+   },
+   {
+    "kind": "check",
+    "at": 0.3,
+    "until": 2.37,
+    "args": {
+     "kicker": "How it played out",
+     "items": [
+      "Design saved launch",
+      "The number stopped meaning anything",
+      "A new club to buy"
+     ],
+     "idx": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "start": 1111.786,
+  "end": 1122.306,
+  "type": "diagram",
+  "name": "loft_pw",
+  "asset": "diag:loft_pw",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 188,
+  "start": 1122.306,
+  "end": 1130.326,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6541970.mp4",
+  "ss": 0.5,
+  "asset": "bunker_6541970",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 1.0,
+    "until": 7.67,
+    "args": {
+     "kicker": "The club you now have to buy",
+     "parts": [
+      [
+       "The ",
+       0
+      ],
+      [
+       "gap wedge",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 189,
+  "start": 1130.326,
+  "end": 1134.266,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_5121742.mp4",
+  "ss": 1.0,
+  "asset": "cast_5121742"
+ },
+ {
+  "id": 190,
+  "start": 1134.266,
+  "end": 1141.586,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846313.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846313",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.97,
+    "args": {
+     "kicker": "Golf Digest",
+     "main": "Thinner faces, tungsten weighting"
+    }
+   }
+  ]
+ },
+ {
+  "id": 191,
+  "start": 1141.586,
+  "end": 1154.486,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_30342459.mp4",
+  "ss": 0.5,
+  "asset": "cast_30342459",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 12.55,
+    "args": {
+     "kicker": "Golf Magazine",
+     "main": "Centre of gravity, placed precisely"
+    }
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "start": 1154.486,
+  "end": 1160.146,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_4198770.mp4",
+  "ss": 2.0,
+  "asset": "bunker_4198770"
+ },
+ {
+  "id": 193,
+  "start": 1160.146,
+  "end": 1166.646,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_32742696.mp4",
+  "ss": 4.0,
+  "asset": "aerial_32742696"
+ },
+ {
+  "id": 194,
+  "start": 1166.646,
+  "end": 1173.546,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/ulster_01.jpg",
+  "asset": "ulster_01",
+  "overlays": [
+   {
+    "kind": "loc",
+    "at": 0.5,
+    "until": 6.55,
+    "args": {
+     "name": "Ulster University",
+     "sub": "Blade vs cavity back 5-iron, peer reviewed"
+    }
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "start": 1173.546,
+  "end": 1185.791,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_15178054.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_15178054",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 11.894,
+    "args": {
+     "kicker": "Robot testing",
+     "main": "More effective loft, more consistent"
+    }
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "start": 1185.791,
+  "end": 1192.371,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573540.mp4",
+  "ss": 2.0,
+  "asset": "range_6573540"
+ },
+ {
+  "id": 197,
+  "start": 1192.371,
+  "end": 1195.331,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_9208361.mp4",
+  "ss": 2.0,
+  "asset": "putt_9208361",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 2.61,
+    "args": {
+     "kicker": "Ulster University",
+     "parts": [
+      [
+       "Forgiveness, ",
+       0
+      ],
+      [
+       "measured",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 198,
+  "start": 1195.331,
+  "end": 1202.451,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_10755051.mp4",
+  "ss": 3.0,
+  "asset": "aerial_10755051",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 4.82,
+    "until": 6.77,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 4.82,
+    "until": 6.77,
+    "args": {
+     "kicker": "The researchers",
+     "main": "Skill level mattered\nmore than the club",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "start": 1202.451,
+  "end": 1211.951,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_2464680.mp4",
+  "ss": 1.0,
+  "asset": "range_2464680"
+ },
+ {
+  "id": 200,
+  "start": 1211.951,
+  "end": 1216.491,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846305.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846305"
+ },
+ {
+  "id": 201,
+  "start": 1216.491,
+  "end": 1223.101,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/vt_02.jpg",
+  "asset": "vt_02",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.26,
+    "args": {
+     "kicker": "Virginia Tech paper, via GolfWRX",
+     "main": "No real difference in feel"
+    }
+   }
+  ]
+ },
+ {
+  "id": 202,
+  "start": 1223.101,
+  "end": 1229.171,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_37995785.mp4",
+  "ss": 1.0,
+  "asset": "sim_37995785"
+ },
+ {
+  "id": 203,
+  "start": 1229.171,
+  "end": 1238.311,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_9362182.mp4",
+  "ss": 1.0,
+  "asset": "bag_9362182",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 8.79,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.5,
+    "until": 8.79,
+    "args": {
+     "kicker": "Tour staff who picked the forged iron",
+     "final": 1,
+     "suffix": " of 15"
+    }
+   }
+  ]
+ },
+ {
+  "id": 204,
+  "start": 1238.311,
+  "end": 1243.611,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846307.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846307",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 4.95,
+    "args": {
+     "kicker": "Blind test",
+     "parts": [
+      [
+       "1 in 3: \u201cforged\u201d ",
+       0
+      ],
+      [
+       "felt softer",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 205,
+  "start": 1243.611,
+  "end": 1246.951,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846308.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846308"
+ },
+ {
+  "id": 206,
+  "start": 1246.951,
+  "end": 1252.711,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_5200687.mp4",
+  "ss": 1.0,
+  "asset": "range_5200687"
+ },
+ {
+  "id": 207,
+  "start": 1252.711,
+  "end": 1263.471,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_17482067.mp4",
+  "ss": 1.0,
+  "asset": "sunset_17482067",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.6,
+    "until": 10.41,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.6,
+    "until": 10.41,
+    "args": {
+     "kicker": "Part three",
+     "main": "Both irons cost you something"
+    }
+   }
+  ]
+ },
+ {
+  "id": 208,
+  "start": 1263.471,
+  "end": 1272.567,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541451.mp4",
+  "ss": 0.5,
+  "asset": "ballslow_6541451"
+ },
+ {
+  "id": 209,
+  "start": 1272.567,
+  "end": 1280.611,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sim_34479242.mp4",
+  "ss": 0.0,
+  "asset": "sim_34479242",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 7.694,
+    "args": {
+     "kicker": "MyGolfSpy lab test",
+     "main": "10 golfers \u2022 scratch to 12"
+    }
+   }
+  ]
+ },
+ {
+  "id": 210,
+  "start": 1280.611,
+  "end": 1288.831,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_36221256.mp4",
+  "ss": 0.5,
+  "asset": "bag_36221256",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.2,
+    "until": 7.87,
+    "args": {
+     "amount": 0.55
+    }
+   },
+   {
+    "kind": "bars",
+    "at": 0.2,
+    "until": 7.87,
+    "args": {
+     "title_parts": [
+      [
+       "Ball ",
+       0
+      ],
+      [
+       "speed",
+       1
+      ],
+      [
+       " (mph)",
+       0
+      ]
+     ],
+     "kicker": "MyGolfSpy stock 6-iron test",
+     "labels": [
+      "P7MB blade 30\u00b0",
+      "Stealth GI 24\u00b0"
+     ],
+     "values": [
+      111.3,
+      117.5
+     ],
+     "highlight": 1,
+     "value_fmt": "{:.1f}",
+     "unit": "",
+     "note": null,
+     "vmax": null
+    }
+   }
+  ]
+ },
+ {
+  "id": 211,
+  "start": 1288.831,
+  "end": 1297.071,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_4784177.mp4",
+  "ss": 3.0,
+  "asset": "aerial_4784177",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.2,
+    "until": 7.89,
+    "args": {
+     "amount": 0.55
+    }
+   },
+   {
+    "kind": "bars",
+    "at": 0.2,
+    "until": 7.89,
+    "args": {
+     "title_parts": [
+      [
+       "Carry ",
+       0
+      ],
+      [
+       "(yards)",
+       1
+      ]
+     ],
+     "kicker": "Same number on the sole",
+     "labels": [
+      "P7MB blade",
+      "Stealth GI"
+     ],
+     "values": [
+      160,
+      177
+     ],
+     "highlight": 1,
+     "value_fmt": "{:.0f}+",
+     "unit": "",
+     "note": null,
+     "vmax": null
+    }
+   }
+  ]
+ },
+ {
+  "id": 212,
+  "start": 1297.071,
+  "end": 1311.711,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6541966.mp4",
+  "ss": 0.5,
+  "asset": "range_6541966"
+ },
+ {
+  "id": 213,
+  "start": 1311.711,
+  "end": 1317.311,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6541964.mp4",
+  "ss": 1.0,
+  "asset": "bunker_6541964",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 5.25,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.5,
+    "until": 5.25,
+    "args": {
+     "kicker": "Matched lofts, blade still slower",
+     "final": 2.4,
+     "decimals": 1,
+     "suffix": " mph",
+     "sub": "and about 7 yards shorter"
+    }
+   }
+  ]
+ },
+ {
+  "id": 214,
+  "start": 1317.311,
+  "end": 1324.211,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573555.mp4",
+  "asset": "ballslow_6573555",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 6.55,
+    "args": {
+     "kicker": "Remember Rory",
+     "parts": [
+      [
+       "10\u201315 yards lost ",
+       0
+      ],
+      [
+       "on a mishit",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "ss": 0.5
+ },
+ {
+  "id": 215,
+  "start": 1324.211,
+  "end": 1330.051,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6256765.mp4",
+  "ss": 1.0,
+  "asset": "range_6256765"
+ },
+ {
+  "id": 216,
+  "start": 1330.051,
+  "end": 1333.631,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_6573523.mp4",
+  "ss": 0.5,
+  "asset": "putt_6573523",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 3.23,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 3.23,
+    "args": {
+     "kicker": "Now the other side",
+     "main": "What a cavity back costs you",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 217,
+  "start": 1333.631,
+  "end": 1335.831,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_5200688.mp4",
+  "ss": 0.3,
+  "asset": "green_5200688"
+ },
+ {
+  "id": 218,
+  "start": 1335.831,
+  "end": 1343.591,
+  "type": "diagram",
+  "name": "descent",
+  "asset": "diag:descent",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 219,
+  "start": 1343.591,
+  "end": 1348.851,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_6573525.mp4",
+  "ss": 0.5,
+  "asset": "putt_6573525"
+ },
+ {
+  "id": 220,
+  "start": 1348.851,
+  "end": 1352.111,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_38172545.mp4",
+  "ss": 1.0,
+  "asset": "putt_38172545"
+ },
+ {
+  "id": 221,
+  "start": 1352.111,
+  "end": 1369.571,
+  "type": "diagram",
+  "name": "dispersion",
+  "asset": "diag:dispersion",
+  "n": 45,
+  "push": true
+ },
+ {
+  "id": 222,
+  "start": 1369.571,
+  "end": 1372.451,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_5973224.mp4",
+  "ss": 0.5,
+  "asset": "workshop_5973224"
+ },
+ {
+  "id": 223,
+  "start": 1372.451,
+  "end": 1383.891,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_37996474.mp4",
+  "ss": 1.0,
+  "asset": "range_37996474",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 11.09,
+    "args": {
+     "kicker": "Golf Monthly club fitter",
+     "parts": [
+      [
+       "Joe ",
+       0
+      ],
+      [
+       "Ferguson",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 224,
+  "start": 1383.891,
+  "end": 1390.151,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/indoor_10321856.mp4",
+  "ss": 0.0,
+  "asset": "indoor_10321856",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 5.91,
+    "args": {
+     "kicker": "P7TW 6-iron vs P790 7-iron",
+     "parts": [
+      [
+       "Both at ",
+       0
+      ],
+      [
+       "30.5\u00b0",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 225,
+  "start": 1390.151,
+  "end": 1398.531,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573484.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573484",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.2,
+    "until": 8.03,
+    "args": {
+     "amount": 0.55
+    }
+   },
+   {
+    "kind": "bars",
+    "at": 0.2,
+    "until": 8.03,
+    "args": {
+     "title_parts": [
+      [
+       "Ball speed ",
+       0
+      ],
+      [
+       "(mph)",
+       1
+      ]
+     ],
+     "kicker": "Joe Ferguson, Golf Monthly",
+     "labels": [
+      "P7TW blade",
+      "P790 hollow"
+     ],
+     "values": [
+      129.5,
+      129.7
+     ],
+     "highlight": 0,
+     "value_fmt": "{:.1f}",
+     "unit": "",
+     "note": null,
+     "vmax": 135
+    }
+   }
+  ]
+ },
+ {
+  "id": 226,
+  "start": 1398.531,
+  "end": 1407.951,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_7901373.mp4",
+  "ss": 1.0,
+  "asset": "green_7901373",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 9.07,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.5,
+    "until": 9.07,
+    "args": {
+     "kicker": "Joe Ferguson",
+     "main": "A demanding iron\nteaches you",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 227,
+  "start": 1407.951,
+  "end": 1413.171,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_37995792.mp4",
+  "ss": 0.3,
+  "asset": "walk_37995792",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 4.87,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 4.87,
+    "args": {
+     "kicker": "",
+     "main": "Both tribes have been sold something",
+     "main_size": 50
+    }
+   }
+  ]
+ },
+ {
+  "id": 228,
+  "start": 1413.171,
+  "end": 1417.051,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_6573413.mp4",
+  "ss": 1.0,
+  "asset": "aerial_6573413"
+ },
+ {
+  "id": 229,
+  "start": 1417.051,
+  "end": 1422.431,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_13671326.mp4",
+  "ss": 5.0,
+  "asset": "bunker_13671326",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 5.03,
+    "args": {
+     "kicker": "Shot Scope via MyGolfSpy",
+     "main": "Approaches from 50+ yards"
+    }
+   }
+  ]
+ },
+ {
+  "id": 230,
+  "start": 1422.431,
+  "end": 1435.531,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573839.mp4",
+  "ss": 0.0,
+  "asset": "bag_6573839",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.2,
+    "until": 12.75,
+    "args": {
+     "amount": 0.55
+    }
+   },
+   {
+    "kind": "bars",
+    "at": 0.2,
+    "until": 12.75,
+    "args": {
+     "title_parts": [
+      [
+       "Approach shots ",
+       0
+      ],
+      [
+       "missed short",
+       1
+      ]
+     ],
+     "kicker": "Shot Scope data via MyGolfSpy",
+     "labels": [
+      "Scratch",
+      "10 hcp",
+      "15 hcp",
+      "25 hcp"
+     ],
+     "values": [
+      25,
+      42,
+      54,
+      69
+     ],
+     "highlight": 3,
+     "value_fmt": "{:.0f}",
+     "unit": "%",
+     "note": null,
+     "vmax": 80
+    }
+   }
+  ]
+ },
+ {
+  "id": 231,
+  "start": 1435.531,
+  "end": 1441.851,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_7901104.mp4",
+  "ss": 1.0,
+  "asset": "green_7901104",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 5.97,
+    "args": {
+     "kicker": "Every level",
+     "parts": [
+      [
+       "Long only ",
+       0
+      ],
+      [
+       "4\u20136%",
+       1
+      ],
+      [
+       " of the time",
+       0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 232,
+  "start": 1441.851,
+  "end": 1443.131,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_33511635.mp4",
+  "ss": 1.0,
+  "asset": "putt_33511635"
+ },
+ {
+  "id": 233,
+  "start": 1443.131,
+  "end": 1448.691,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_6573636.mp4",
+  "ss": 1.0,
+  "asset": "putt_6573636"
+ },
+ {
+  "id": 234,
+  "start": 1448.691,
+  "end": 1454.651,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6256768.mp4",
+  "ss": 0.3,
+  "asset": "bunker_6256768"
+ },
+ {
+  "id": 235,
+  "start": 1454.651,
+  "end": 1457.631,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_38025622.mp4",
+  "ss": 2.0,
+  "asset": "bunker_38025622"
+ },
+ {
+  "id": 236,
+  "start": 1457.631,
+  "end": 1463.871,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_854337.mp4",
+  "ss": 1.0,
+  "asset": "bunker_854337",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 5.89,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.5,
+    "until": 5.89,
+    "args": {
+     "kicker": "Greenside sand & water in front",
+     "final": 72,
+     "suffix": "%"
+    }
+   }
+  ]
+ },
+ {
+  "id": 237,
+  "start": 1463.871,
+  "end": 1466.631,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_4220577.mp4",
+  "ss": 1.0,
+  "asset": "bunker_4220577"
+ },
+ {
+  "id": 238,
+  "start": 1466.631,
+  "end": 1472.211,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bunker_6101751.mp4",
+  "ss": 1.0,
+  "asset": "bunker_6101751"
+ },
+ {
+  "id": 239,
+  "start": 1472.211,
+  "end": 1477.991,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_6256819.mp4",
+  "ss": 1.0,
+  "asset": "sunset_6256819",
+  "trans": "dissolve",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 5.43,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.5,
+    "until": 5.43,
+    "args": {
+     "kicker": "The honest verdict",
+     "main": "Match the iron to the strike",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 240,
+  "start": 1477.991,
+  "end": 1486.051,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573534.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6573534",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 7.71,
+    "args": {
+     "kicker": "Strikes spread, misses short",
+     "main": "Play a cavity back"
+    }
+   }
+  ]
+ },
+ {
+  "id": 241,
+  "start": 1486.051,
+  "end": 1491.291,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_37995807.mp4",
+  "ss": 1.0,
+  "asset": "range_37995807"
+ },
+ {
+  "id": 242,
+  "start": 1491.291,
+  "end": 1494.931,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573835.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573835",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 3.29,
+    "args": {
+     "kicker": "Ask your fitter",
+     "main": "High-launch, extra-loft versions"
+    }
+   }
+  ]
+ },
+ {
+  "id": 243,
+  "start": 1494.931,
+  "end": 1504.611,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573578.mp4",
+  "ss": 0.0,
+  "asset": "bag_6573578",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 9.33,
+    "args": {
+     "kicker": "Golf Magazine on Ping's G430",
+     "main": "Let the head do the work"
+    }
+   }
+  ]
+ },
+ {
+  "id": 244,
+  "start": 1504.611,
+  "end": 1509.351,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6541449.mp4",
+  "ss": 1.0,
+  "asset": "range_6541449"
+ },
+ {
+  "id": 245,
+  "start": 1509.351,
+  "end": 1511.931,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_6541844.mp4",
+  "ss": 1.0,
+  "asset": "green_6541844"
+ },
+ {
+  "id": 246,
+  "start": 1511.931,
+  "end": 1526.811,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573611.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6573611",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 14.53,
+    "args": {
+     "kicker": "Single digit to low double digit",
+     "main": "The players cavity back"
+    }
+   }
+  ]
+ },
+ {
+  "id": 247,
+  "start": 1526.811,
+  "end": 1531.911,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/snedeker_01.jpg",
+  "asset": "snedeker_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 4.75,
+    "args": {
+     "kicker": "Won with Ping's i240",
+     "main": "Brandt Snedeker"
+    }
+   }
+  ]
+ },
+ {
+  "id": 248,
+  "start": 1531.911,
+  "end": 1535.791,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/bag_6573836.mp4",
+  "ss": 1.0,
+  "asset": "bag_6573836",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.5,
+    "until": 3.53,
+    "args": {
+     "kicker": "Players cavity back",
+     "parts": [
+      [
+       "Compact head, ",
+       0
+      ],
+      [
+       "safety net",
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 249,
+  "start": 1535.791,
+  "end": 1548.071,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_37995798.mp4",
+  "ss": 1.0,
+  "asset": "range_37995798",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 11.93,
+    "args": {
+     "kicker": "Centre strikes, need height control",
+     "main": "The blade earns its place"
+    }
+   }
+  ]
+ },
+ {
+  "id": 250,
+  "start": 1548.071,
+  "end": 1552.931,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_9362357.mp4",
+  "ss": 1.0,
+  "asset": "walk_9362357",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 4.51,
+    "args": {
+     "amount": 0.25
+    }
+   },
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 4.51,
+    "args": {
+     "kicker": "Bud Cauley",
+     "parts": [
+      [
+       "Titleist 620 MB",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 251,
+  "start": 1552.931,
+  "end": 1560.851,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/putt_37996471.mp4",
+  "ss": 0.5,
+  "asset": "putt_37996471"
+ },
+ {
+  "id": 252,
+  "start": 1560.851,
+  "end": 1567.051,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_6573456.mp4",
+  "ss": 1.0,
+  "asset": "range_6573456",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.4,
+    "until": 5.85,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.4,
+    "until": 5.85,
+    "args": {
+     "kicker": "",
+     "main": "One great range session\nis not a season",
+     "main_size": 52
+    }
+   }
+  ]
+ },
+ {
+  "id": 253,
+  "start": 1567.051,
+  "end": 1572.451,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_9362375.mp4",
+  "ss": 1.0,
+  "asset": "walk_9362375"
+ },
+ {
+  "id": 254,
+  "start": 1572.451,
+  "end": 1584.011,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_6256583.mp4",
+  "ss": 1.0,
+  "asset": "walk_6256583",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.6,
+    "until": 11.21,
+    "args": {
+     "amount": 0.42
+    }
+   },
+   {
+    "kind": "counter",
+    "at": 0.6,
+    "until": 11.21,
+    "args": {
+     "kicker": "2026 winners using mixed sets",
+     "final": 28,
+     "sub": "15 with a forgiving 4-iron only"
+    }
+   }
+  ]
+ },
+ {
+  "id": 255,
+  "start": 1584.011,
+  "end": 1590.011,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/morikawa_01.jpg",
+  "asset": "morikawa_01",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 5.65,
+    "args": {
+     "kicker": "P730 blades + P7CB",
+     "main": "Collin Morikawa"
+    }
+   }
+  ]
+ },
+ {
+  "id": 256,
+  "start": 1590.011,
+  "end": 1598.031,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_5200679.mp4",
+  "ss": 1.0,
+  "asset": "walk_5200679",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.0,
+    "until": 7.67,
+    "args": {
+     "amount": 0.25
+    }
+   },
+   {
+    "kind": "box",
+    "at": 0.4,
+    "until": 7.67,
+    "args": {
+     "kicker": "Matt Fitzpatrick",
+     "parts": [
+      [
+       "13-year-old Ping S55s + i210 4-iron",
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "blur": true
+ },
+ {
+  "id": 257,
+  "start": 1598.031,
+  "end": 1602.351,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_12944872.mp4",
+  "ss": 14.0,
+  "asset": "aerial_12944872"
+ },
+ {
+  "id": 258,
+  "start": 1602.351,
+  "end": 1605.831,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_08.jpg",
+  "asset": "tiger_08",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.4,
+    "until": 3.13,
+    "args": {
+     "kicker": "Augusta, 1997",
+     "main": "The original split set"
+    }
+   }
+  ]
+ },
+ {
+  "id": 259,
+  "start": 1605.831,
+  "end": 1612.911,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_6256823.mp4",
+  "ss": 1.0,
+  "asset": "sunset_6256823",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 6.73,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.5,
+    "until": 6.73,
+    "args": {
+     "kicker": "",
+     "main": "Forgiveness where you need it,\nprecision where you can use it",
+     "main_size": 46
+    }
+   }
+  ]
+ },
+ {
+  "id": 260,
+  "start": 1612.911,
+  "end": 1618.031,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_38053415.mp4",
+  "ss": 1.0,
+  "asset": "range_38053415"
+ },
+ {
+  "id": 261,
+  "start": 1618.031,
+  "end": 1629.411,
+  "type": "diagram",
+  "name": "strike_tight",
+  "asset": "diag:strike_tight",
+  "n": 40,
+  "push": true
+ },
+ {
+  "id": 262,
+  "start": 1629.411,
+  "end": 1634.811,
+  "type": "diagram",
+  "name": "strike_spread",
+  "asset": "diag:strike_spread",
+  "n": 40
+ },
+ {
+  "id": 263,
+  "start": 1634.811,
+  "end": 1643.911,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/range_37995786.mp4",
+  "ss": 1.0,
+  "asset": "range_37995786",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 8.75,
+    "args": {
+     "kicker": "On a launch monitor",
+     "main": "Best strike vs worst strike"
+    }
+   }
+  ]
+ },
+ {
+  "id": 264,
+  "start": 1643.911,
+  "end": 1653.271,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_6256822.mp4",
+  "ss": 1.0,
+  "asset": "walk_6256822",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 9.01,
+    "args": {
+     "kicker": "Still legal for amateurs (USGA)",
+     "main": "Pre-April 1990 Ping Eye 2"
+    }
+   }
+  ]
+ },
+ {
+  "id": 265,
+  "start": 1653.271,
+  "end": 1655.211,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_38025619.mp4",
+  "ss": 1.0,
+  "asset": "aerial_38025619",
+  "trans": "dissolve",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.3,
+    "until": 1.59,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.3,
+    "until": 1.59,
+    "args": {
+     "kicker": "",
+     "main": "The final twist",
+     "main_size": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 266,
+  "start": 1655.211,
+  "end": 1662.111,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_07.jpg",
+  "asset": "tiger_07",
+  "overlays": [
+   {
+    "kind": "ll",
+    "at": 0.5,
+    "until": 6.55,
+    "args": {
+     "kicker": "His famous stinger",
+     "main": "Tiger Woods"
+    }
+   }
+  ]
+ },
+ {
+  "id": 267,
+  "start": 1662.111,
+  "end": 1670.396,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6541457.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6541457",
+  "overlays": [
+   {
+    "kind": "box",
+    "at": 0.6,
+    "until": 7.935,
+    "args": {
+     "kicker": "Borrowed from Earl Woods",
+     "parts": [
+      [
+       "A ",
+       0
+      ],
+      [
+       "Ping Eye 2",
+       1
+      ],
+      [
+       " 1-iron",
+       0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "start": 1670.396,
+  "end": 1676.056,
+  "type": "photo",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/photos/tiger_13.jpg",
+  "asset": "tiger_13",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.5,
+    "until": 5.31,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.5,
+    "until": 5.31,
+    "args": {
+     "kicker": "",
+     "main": "The greatest blade player\nlearned on a cavity back",
+     "main_size": 48
+    }
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "start": 1676.056,
+  "end": 1681.916,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_6256750.mp4",
+  "ss": 1.0,
+  "asset": "walk_6256750"
+ },
+ {
+  "id": 270,
+  "start": 1681.916,
+  "end": 1688.936,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/workshop_11903829.mp4",
+  "ss": 3.0,
+  "asset": "workshop_11903829"
+ },
+ {
+  "id": 271,
+  "start": 1688.936,
+  "end": 1698.016,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_31746930.mp4",
+  "ss": 10.0,
+  "asset": "aerial_31746930"
+ },
+ {
+  "id": 272,
+  "start": 1698.016,
+  "end": 1701.576,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/forge_5846396.mp4",
+  "ss": 1.0,
+  "asset": "forge_5846396",
+  "trans": "dissolve"
+ },
+ {
+  "id": 273,
+  "start": 1701.576,
+  "end": 1705.236,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/cast_5121751.mp4",
+  "ss": 1.0,
+  "asset": "cast_5121751"
+ },
+ {
+  "id": 274,
+  "start": 1705.236,
+  "end": 1708.656,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/ballslow_6573553.mp4",
+  "ss": 1.0,
+  "asset": "ballslow_6573553"
+ },
+ {
+  "id": 275,
+  "start": 1708.656,
+  "end": 1717.156,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/sunset_9362119.mp4",
+  "ss": 2.0,
+  "asset": "sunset_9362119",
+  "overlays": [
+   {
+    "kind": "dim",
+    "at": 0.8,
+    "until": 8.15,
+    "args": {
+     "amount": 0.38
+    }
+   },
+   {
+    "kind": "title",
+    "at": 0.8,
+    "until": 8.15,
+    "args": {
+     "kicker": "",
+     "main": "Choose the iron that matches\nyour strike, not your ego",
+     "main_size": 46
+    }
+   }
+  ]
+ },
+ {
+  "id": 276,
+  "start": 1717.156,
+  "end": 1725.036,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/green_18764316.mp4",
+  "ss": 1.0,
+  "asset": "green_18764316"
+ },
+ {
+  "id": 277,
+  "start": 1725.036,
+  "end": 1734.936,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/walk_6256584.mp4",
+  "ss": 1.0,
+  "asset": "walk_6256584"
+ },
+ {
+  "id": 278,
+  "start": 1734.936,
+  "end": 1747.16,
+  "type": "video",
+  "src": "D:/Golf Documentary Toolkit/Blade vs Cavity Back/stock_pexels/aerial_38109206.mp4",
+  "ss": 2.0,
+  "asset": "aerial_38109206",
+  "fade_out": 1.5
+ }
+]

@@ -1,0 +1,14 @@
+# media and render output never go in the repo
+*.mp4
+*.mp3
+*.wav
+*.ts
+*.part
+render/segments/
+render/layers/
+render/ts/
+render/thumbs/
+stock_pexels/
+photos/*.jpg
+photos/*.png
+__pycache__/
